@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detection Process | SentinelAI Vision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="inner-page">
+  <header class="site-header glass">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#hero"><span class="brand-mark">◉</span><span>SentinelAI Vision</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="concepts.html">Concepts</a>
+        <a href="applications.html">Applications</a>
+        <a href="contact.html">Resource Desk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section inner-main">
+    <div class="container">
+      <div class="section-heading reveal" data-anim="fade-up">
+        <p class="section-kicker">Pipeline Blueprint</p>
+        <h1>Operational Flow for Weapon Detection</h1>
+        <p>This page breaks down the end-to-end detection lifecycle in clear stages so readers can map theory to implementation.</p>
+      </div>
+
+      <div class="feature-banner glass reveal" data-anim="zoom-in">
+        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&q=80" alt="Cybersecurity operations center with data screens" />
+        <div class="feature-banner-content">
+          <h2>Pipeline Thinking</h2>
+          <p>A reliable system is not just a model. It is data flow, preprocessing, inference control, and post-detection response.</p>
+        </div>
+      </div>
+      <div class="process-flow glass reveal" data-anim="slide-up">
+        <div class="step">
+          <span>01</span>
+          <h3>Input</h3>
+          <p>Acquire streams from camera endpoints with frame timestamps and source identifiers.</p>
+        </div>
+        <div class="connector"></div>
+        <div class="step">
+          <span>02</span>
+          <h3>Processing</h3>
+          <p>Resize frames, denoise, and normalize for stable inference across lighting conditions.</p>
+        </div>
+        <div class="connector"></div>
+        <div class="step">
+          <span>03</span>
+          <h3>Detection</h3>
+          <p>Execute YOLO/CNN model inferencing and apply confidence + IoU filtering.</p>
+        </div>
+        <div class="connector"></div>
+        <div class="step">
+          <span>04</span>
+          <h3>Output</h3>
+          <p>Emit prioritized alerts to operators with frame snapshots and metadata logs.</p>
+        </div>
+      </div>
+
+      <section class="reading-section reveal" data-anim="fade-up">
+        <h2>Operational Notes</h2>
+        <div class="reading-grid">
+          <article class="glass reading-card">
+            <h3>Latency Budgeting</h3>
+            <p>Define maximum inference time per frame and monitor system bottlenecks in preprocessing and postprocessing.</p>
+          </article>
+          <article class="glass reading-card">
+            <h3>Alert Prioritization</h3>
+            <p>Score outputs by confidence, object size, and location relevance to reduce alert fatigue.</p>
+          </article>
+          <article class="glass reading-card">
+            <h3>Human-in-the-Loop Review</h3>
+            <p>Analysts should validate high-impact detections before irreversible response actions are triggered.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 SentinelAI Vision. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

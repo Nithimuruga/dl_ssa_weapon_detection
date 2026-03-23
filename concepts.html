@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deep Learning Concepts | SentinelAI Vision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="inner-page">
+  <header class="site-header glass">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#hero"><span class="brand-mark">◉</span><span>SentinelAI Vision</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="process.html">Process</a>
+        <a href="applications.html">Applications</a>
+        <a href="contact.html">Resource Desk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section inner-main">
+    <div class="container">
+      <div class="section-heading reveal" data-anim="fade-up">
+        <p class="section-kicker">Deep Learning Stack</p>
+        <h1>CNN, Computer Vision, and YOLO in Action</h1>
+        <p>This page is designed as a concise reading module. Explore the visual blocks and concept notes to understand how each component contributes to reliable object detection in surveillance scenes.</p>
+      </div>
+
+      <div class="feature-banner glass reveal" data-anim="zoom-in">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80" alt="AI servers and data center infrastructure" />
+        <div class="feature-banner-content">
+          <h2>Concept Layering Matters</h2>
+          <p>Strong performance comes from combining robust feature extraction, contextual scene analysis, and fast object localization.</p>
+        </div>
+      </div>
+      <div class="card-grid concept-grid">
+        <article class="glass concept-card reveal" data-anim="zoom-in">
+          <h3>CNN Backbone</h3>
+          <p>Deep convolution blocks capture edges, shapes, and semantic patterns that distinguish weapon-like objects under real-world conditions.</p>
+          <p class="article-note">Focus area: receptive fields, residual blocks, feature pyramids.</p>
+        </article>
+        <article class="glass concept-card reveal" data-anim="zoom-in">
+          <h3>Computer Vision Layer</h3>
+          <p>Techniques like region analysis, tracking, and perspective correction improve consistency across dynamic scenes.</p>
+          <p class="article-note">Focus area: frame differencing, optical flow, occlusion handling.</p>
+        </article>
+        <article class="glass concept-card reveal" data-anim="zoom-in">
+          <h3>YOLO Detector</h3>
+          <p>YOLO performs single-pass detection to preserve high frame rates while producing bounding boxes with class confidence scores.</p>
+          <p class="article-note">Focus area: anchors, confidence thresholds, NMS.</p>
+        </article>
+      </div>
+
+      <section class="reading-section reveal" data-anim="fade-up">
+        <h2>Suggested Reading Path</h2>
+        <div class="reading-grid">
+          <article class="glass reading-card">
+            <h3>1. Start with Image Features</h3>
+            <p>Understand how kernels capture gradients and textures before jumping to full detection frameworks.</p>
+          </article>
+          <article class="glass reading-card">
+            <h3>2. Learn Detection Metrics</h3>
+            <p>Study precision, recall, mAP, and IoU to evaluate whether a model is genuinely useful in safety scenarios.</p>
+          </article>
+          <article class="glass reading-card">
+            <h3>3. Analyze Failure Cases</h3>
+            <p>Review low-light scenes, motion blur, and occlusion-heavy footage to understand model limitations.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 SentinelAI Vision. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

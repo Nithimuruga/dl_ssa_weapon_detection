@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Based Weapon Detection | SentinelAI Vision</title>
+  <meta name="description" content="AI-Based Weapon Detection in Surveillance Cameras using deep learning, computer vision, and YOLO pipelines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="background-orb orb-one"></div>
+  <div class="background-orb orb-two"></div>
+  <header class="site-header glass">
+    <div class="container nav-wrap">
+      <a class="brand" href="#hero">
+        <span class="brand-mark">◉</span>
+        <span>SentinelAI Vision</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#intro">Introduction</a>
+        <a href="#insights">Visual Insights</a>
+        <a href="#concepts">Concepts</a>
+        <a href="#process">Process</a>
+        <a href="#applications">Applications</a>
+        <a href="#challenges">Challenges</a>
+        <a href="#faq">FAQ</a>
+        <a href="#future">Future</a>
+        <a href="concepts.html">Concepts+</a>
+        <a href="process.html">Process+</a>
+        <a href="applications.html">Use Cases+</a>
+        <a href="contact.html">Resource Desk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-media" id="heroParallax"></div>
+      <div class="container hero-content reveal" data-anim="fade-up">
+        <p class="eyebrow">Educational AI Security Knowledge Hub</p>
+        <h1>AI-Based Weapon Detection in Surveillance Cameras</h1>
+        <p class="hero-subtitle">Learn how modern deep learning pipelines detect dangerous objects in real-time surveillance streams, from data preparation to detection decisions and ethical deployment.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#intro">Start Learning</a>
+          <a class="btn btn-secondary" href="applications.html">Browse Case Studies</a>
+          <a class="btn btn-secondary" href="contact.html">Join Discussion</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="intro">
+      <div class="container">
+        <div class="section-heading reveal" data-anim="fade-up">
+          <p class="section-kicker">Introduction</p>
+          <h2>What Is AI-Based Weapon Detection</h2>
+          <p>AI weapon detection is a computer vision task where models inspect surveillance frames and classify objects that may represent threats. This content-first guide focuses on the concepts, workflows, and practical constraints that learners should understand before real-world implementation.</p>
+        </div>
+        <div class="card-grid intro-grid">
+          <article class="glass card reveal" data-anim="fade-up">
+            <i class="fa-solid fa-video card-icon"></i>
+            <h3>Frame-by-Frame Analysis</h3>
+            <p>Video streams are decomposed into frames so models can inspect shape, posture, and object context at high frequency.</p>
+          </article>
+          <article class="glass card reveal" data-anim="fade-up">
+            <i class="fa-solid fa-brain card-icon"></i>
+            <h3>Feature Learning</h3>
+            <p>CNN-based backbones automatically learn edges, contours, and higher-order features that distinguish threat objects.</p>
+          </article>
+          <article class="glass card reveal" data-anim="fade-up">
+            <i class="fa-solid fa-bell card-icon alert"></i>
+            <h3>Confidence-Based Alerts</h3>
+            <p>Detections are filtered by confidence thresholds to reduce noise while preserving fast awareness for responders.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="insights">
+      <div class="container">
+        <div class="section-heading reveal" data-anim="fade-up">
+          <p class="section-kicker">Visual Insights</p>
+          <h2>Image-Led Learning Blocks</h2>
+          <p>Use these quick visual explainers to understand the operational environment, model behavior, and analyst workflows.</p>
+        </div>
+        <div class="media-grid">
+          <article class="glass media-card reveal" data-anim="zoom-in">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80" alt="AI monitoring dashboard in security operations room" />
+            <div class="media-content">
+              <h3>Control Room Analytics</h3>
+              <p>Operators review model outputs with heatmaps, object boxes, and alert timelines for situational awareness.</p>
+            </div>
+          </article>
+          <article class="glass media-card reveal" data-anim="zoom-in">
+            <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=80" alt="Surveillance camera in urban environment" />
+            <div class="media-content">
+              <h3>Smart Camera Feeds</h3>
+              <p>Edge and cloud inference pipelines process camera feeds in parallel for responsive threat screening.</p>
+            </div>
+          </article>
+          <article class="glass media-card reveal" data-anim="zoom-in">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80" alt="Code and neural network visualization" />
+            <div class="media-content">
+              <h3>Model Training Lab</h3>
+              <p>Research teams curate datasets, tune hyperparameters, and evaluate precision-recall trade-offs.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="concepts">
+      <div class="container">
+        <div class="section-heading reveal" data-anim="fade-up">
+          <p class="section-kicker">Deep Learning Concepts</p>
+          <h2>Core Technologies Behind Detection</h2>
+          <p>These are the three pillars students and practitioners should master when studying AI surveillance detection systems.</p>
+        </div>
+        <div class="card-grid concept-grid">
+          <article class="glass concept-card reveal" data-anim="zoom-in">
+            <h3>CNN</h3>
+            <p>Convolutional layers capture low-to-high level features and make robust classification possible under noisy camera footage.</p>
+          </article>
+          <article class="glass concept-card reveal" data-anim="zoom-in">
+            <h3>Computer Vision</h3>
+            <p>Scene understanding, tracking, and localization algorithms help map object behavior over time and location.</p>
+          </article>
+          <article class="glass concept-card reveal" data-anim="zoom-in">
+            <h3>YOLO</h3>
+            <p>YOLO enables high-speed object detection in single forward passes, making it ideal for real-time camera systems.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-heading reveal" data-anim="fade-up">
+          <p class="section-kicker">Working Process</p>
+          <h2>From Live Video to Actionable Alert</h2>
+          <p>The standard workflow below explains how raw camera footage becomes a scored detection event and operator-visible output.</p>
+        </div>
+        <div class="process-flow glass reveal" data-anim="slide-up">
+          <div class="step">
+            <span>01</span>
+            <h3>Input</h3>
+            <p>Capture real-time camera streams.</p>
+          </div>
+          <div class="connector"></div>
+          <div class="step">
+            <span>02</span>
+            <h3>Processing</h3>
+            <p>Preprocess and normalize visual frames.</p>
+          </div>
+          <div class="connector"></div>
+          <div class="step">
+            <span>03</span>
+            <h3>Detection</h3>
+            <p>Run YOLO/CNN inference with confidence filters.</p>
+          </div>
+          <div class="connector"></div>
+          <div class="step">
+            <span>04</span>
+            <h3>Output</h3>
+            <p>Trigger alerts, dashboard updates, and logs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="applications">
+      <div class="container">
+        <div class="section-heading reveal" data-anim="fade-up">
+          <p class="section-kicker">Applications</p>
+          <h2>High-Impact Security Environments</h2>
+          <p>A single learning framework can be adapted to many sectors with different operational priorities and risk profiles.</p>
+        </div>
+        <div class="applications-grid">
+          <article class="glass app-card reveal" data-anim="fade-up">
+            <i class="fa-solid fa-plane"></i>
+            <h3>Airports</h3>
+            <p>Baggage zones and entry corridors require low-latency detection and high-confidence escalation protocols.</p>
+          </article>
+          <article class="glass app-card reveal" data-anim="fade-up">
+            <i class="fa-solid fa-city"></i>
+            <h3>Smart Cities</h3>
+            <p>Distributed cameras across transport and public zones support citywide anomaly monitoring.</p>
+          </article>
+          <article class="glass app-card reveal" data-anim="fade-up">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Public Safety</h3>
+            <p>Schools, malls, and hospitals benefit from early warning and operator-assisted validation.</p>
+          </article>
+          <article class="glass app-card reveal" data-anim="fade-up">
+            <i class="fa-solid fa-helmet-un"></i>
+            <h3>Military Zones</h3>
+            <p>Layered surveillance supports perimeter defense and rapid tactical awareness.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-heading reveal" data-anim="fade-up">
+          <p class="section-kicker">FAQ</p>
+          <h2>Common Questions for Learners</h2>
+        </div>
+        <div class="faq-grid">
+          <article class="glass faq-card reveal" data-anim="fade-up">
+            <h3>How much data is needed?</h3>
+            <p>Practical training often begins with thousands of annotated frames, then expands with domain-specific data for stronger generalization.</p>
+          </article>
+          <article class="glass faq-card reveal" data-anim="fade-up">
+            <h3>Can YOLO run on edge devices?</h3>
+            <p>Yes. Lightweight YOLO variants can run on optimized edge hardware with quantization and acceleration libraries.</p>
+          </article>
+          <article class="glass faq-card reveal" data-anim="fade-up">
+            <h3>What is the main ethical risk?</h3>
+            <p>Bias and false alarms can impact real people, so strong governance, audits, and human oversight are essential.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="challenges">
+      <div class="container">
+        <div class="section-heading reveal" data-anim="fade-up">
+          <p class="section-kicker">Challenges</p>
+          <h2>Critical Constraints to Solve</h2>
+        </div>
+        <div class="challenge-list">
+          <article class="glass warning-card reveal" data-anim="slide-up">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <p>False positives in cluttered scenes can trigger operational overhead.</p>
+          </article>
+          <article class="glass warning-card reveal" data-anim="slide-up">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <p>Low-light footage and occlusion impact model confidence and precision.</p>
+          </article>
+          <article class="glass warning-card reveal" data-anim="slide-up">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <p>Privacy, legal compliance, and bias mitigation require strong governance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section future" id="future">
+      <div class="container">
+        <div class="section-heading reveal" data-anim="fade-up">
+          <p class="section-kicker">Future Scope</p>
+          <h2>Next Generation Predictive Security</h2>
+          <p>Future systems will combine multimodal AI, edge inferencing, federated learning, and explainable vision to deliver more transparent and privacy-aware threat intelligence.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 SentinelAI Vision. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

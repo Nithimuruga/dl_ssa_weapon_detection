@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resource Desk | SentinelAI Vision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="inner-page">
+  <div class="background-orb orb-one"></div>
+  <div class="background-orb orb-two"></div>
+
+  <header class="site-header glass">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#hero"><span class="brand-mark">◉</span><span>SentinelAI Vision</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="concepts.html">Concepts</a>
+        <a href="process.html">Process</a>
+        <a href="applications.html">Applications</a>
+        <a href="contact.html">Resource Desk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section inner-main">
+    <div class="container">
+      <div class="section-heading reveal" data-anim="fade-up">
+        <p class="section-kicker">Resource Desk</p>
+        <h1>Ask Questions, Request Notes, Share Feedback</h1>
+        <p>Use this page to request study resources, suggest topics, or submit questions about AI-based weapon detection workflows.</p>
+      </div>
+
+      <section class="contact-layout reveal" data-anim="slide-up">
+        <article class="glass contact-info-panel">
+          <h2>What You Can Request</h2>
+          <ul class="contact-highlights">
+            <li><i class="fa-solid fa-check"></i> Beginner-friendly concept notes and glossary files</li>
+            <li><i class="fa-solid fa-check"></i> Reading paths for CNN, YOLO, and CV research</li>
+            <li><i class="fa-solid fa-check"></i> Suggested datasets and evaluation references</li>
+          </ul>
+          <p class="contact-meta">Community response cycle: typically within 24-48 hours</p>
+        </article>
+
+        <article class="glass contact-form-panel">
+          <form id="demoForm" novalidate>
+            <div class="form-grid">
+              <div class="field-wrap">
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" placeholder="Jane Wilson" required minlength="2" />
+                <p class="field-error" data-error-for="name"></p>
+              </div>
+
+              <div class="field-wrap">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="jane@email.com" required />
+                <p class="field-error" data-error-for="email"></p>
+              </div>
+
+              <div class="field-wrap">
+                <label for="organization">Institution / Group</label>
+                <input id="organization" name="organization" type="text" placeholder="University AI Lab" required minlength="2" />
+                <p class="field-error" data-error-for="organization"></p>
+              </div>
+
+              <div class="field-wrap">
+                <label for="deployment">Topic Type</label>
+                <select id="deployment" name="deployment" required>
+                  <option value="">Select topic</option>
+                  <option value="fundamentals">Fundamentals</option>
+                  <option value="research">Research Papers</option>
+                  <option value="datasets">Datasets & Benchmarks</option>
+                </select>
+                <p class="field-error" data-error-for="deployment"></p>
+              </div>
+
+              <div class="field-wrap full-width">
+                <label for="message">Your Question / Feedback</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us what concept you want to learn, what confused you, or what content you want added." required minlength="20"></textarea>
+                <p class="field-error" data-error-for="message"></p>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-btn">
+              <span>Submit Request</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+
+          <div class="success-panel" id="successPanel" aria-live="polite">
+            <div class="success-ring"></div>
+            <div class="success-check">✓</div>
+            <h3>Thanks, Your Message Was Sent</h3>
+            <p>Your request is now in the resource queue and will be reviewed soon.</p>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 SentinelAI Vision. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
